@@ -19,3 +19,5 @@ Within this project, I contributed to the development of a website presenting th
 
 ![](images/clipboard-1710945849.png)
 :::
+
+Chytrý, M., Axmanová, I., Divíšek, J., **Friesová, K.**, Holubová, D., Palpurina, S., Řezníčková, M., Večeřa, M. & Knollová, I. (2026). *Czech Vegetation Database: an open source of vegetation-plot data for research and applications.* **Preslia** 98: 187–207. [![Static Badge](https://img.shields.io/badge/DOI-10.23855%2Fpreslia.2026.187-green)](https://doi.org/10.23855/preslia.2026.187) – Data: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19231152.svg)](https://doi.org/10.5281/zenodo.19231152)

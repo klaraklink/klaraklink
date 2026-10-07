@@ -10,6 +10,10 @@ format:
 
 ## 2026
 
+
+Chytrý, M., Axmanová, I., Divíšek, J., **Friesová, K.**, Holubová, D., Palpurina, S., Řezníčková, M., Večeřa, M. & Knollová, I. (2026). *Czech Vegetation Database: an open source of vegetation-plot data for research and applications.* **Preslia** 98: 187–207. [![Static Badge](https://img.shields.io/badge/DOI-10.23855%2Fpreslia.2026.187-green)](https://doi.org/10.23855/preslia.2026.187) – Data: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19231152.svg)](https://doi.org/10.5281/zenodo.19231152)
+
+
 Chytrý, K., Clark, A. T., Dullinger, S., Chytrý, M., Těšitel, J., Bruelheide, H., Doležal, J., Fenu, G., Hájek, M., Hájková, P., Jandt, U., Kertész, M., Ónodi, G., Petřík, P., Černý, T. & **Friesová, K.** (2026). *Can we trust vegetation resurveys?* **Journal of Ecology** 114: e70425. [![Static Badge](https://img.shields.io/badge/DOI-10.1111%2F1365--2745.70425-green)](https://doi.org/10.1111/1365-2745.70425) – Data and code: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21786468.svg)](https://doi.org/10.5281/zenodo.21786468)
 
 **Friesová, K.**, Pustková, Š., Hubatka, P., Janišová, N., Nejeschlebová, K., Rohel, J., Sobotka, V., Šmerdová, E., Večeřa, M., Kadaš, D., Kopčan, B., Krejčová, M., Kučerová, A., Axmanová, I., Dřevojan, P., Janišová, M., Nikolei, R., Szokala, D., Stanišić-Vujačić, M., Stešević, D., Danihelka, J. & Chytrý, M. (2026). *Forest herb-layer species richness in the western Balkan diversity hotspot.* **Journal of Vegetation Science** 37: e70167. [![Static Badge](https://img.shields.io/badge/DOI-10.1111%2Fjvs.70167-green?link=https%3A%2F%2Fdoi.org%2F10.1111%2Fjvs.701)](https://doi.org/10.1111/jvs.70167) – Data and code: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21453601.svg)](https://doi.org/10.5281/zenodo.21453601)
